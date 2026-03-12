@@ -1,0 +1,50 @@
+.h1t {
+    text-align: center;
+    background-color: crimson;
+    border-radius: 5px;
+    margin: 0 auto;
+    padding: 20px 90px;
+    border-width: 40%;
+    margin-bottom: 50px;
+} 
+
+.card{
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.footer{
+  background:#111;
+  color:#fff;
+  padding:40px 20px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:30px;
+}
+
+.footer-box{
+  flex:1;
+  min-width:200px;
+}
+
+.footer-box a{
+  display:block;
+  color:#ddd;
+  text-decoration:none;
+  margin:5px 0;
+}
+
+.footer-box a:hover{
+  color:#fff;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:30px;
+  border-top:1px solid #333;
+  padding-top:15px;
+}
